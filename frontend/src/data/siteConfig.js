@@ -122,7 +122,7 @@ export const siteConfig = {
   privacyPolicy: {
     effectiveDate: 'December 13, 2026',
     intro:
-      'Risala Global LLC ("we," "our," or "us") operates the RISALA360: Fitness Hub mobile application. This Privacy Policy explains how we collect, use, and protect your data.',
+      'Risala Global LLC operates the RISALA360: Fitness Hub mobile application. This Privacy Policy explains how we collect, use, and protect your data.',
     items: [
       {
         title: 'Account & Profile Data',
