@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="skyGrad" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="32" y1="28" x2="96" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#skyGrad)" />
+  <circle cx="64" cy="64" r="40" stroke="white" stroke-opacity="0.35" stroke-width="5" stroke-dasharray="180 42" stroke-linecap="round" />
+  <path d="M64 26C48 39 40 53 40 67C40 80.2548 50.7452 91 64 91C77.2548 91 88 80.2548 88 67C88 53 80 39 64 26Z" fill="url(#innerGrad)" />
+  <path d="M52 67L60 75L77 56" stroke="#0284c7" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
