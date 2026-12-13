@@ -265,7 +265,7 @@ export default function ContactPage() {
                     variant="primary"
                     size="lg"
                     disabled={isSubmitting}
-                    className="w-full text-sm font-bold shadow-sm bg-sky-500 hover:bg-sky-600 text-white"
+                    className="w-full text-sm font-bold shadow-sm"
                   >
                     {isSubmitting ? 'Sending...' : 'Send Support Message'}
                     <ArrowRight className="w-4 h-4 ml-2" />

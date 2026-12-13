@@ -25,6 +25,15 @@ const featureIconMap = {
   Timer,
 };
 
+const featureImageMap = {
+  'multi-language-recipes': '/3.jpeg',
+  'portion-calorie-calculator': '/3.jpeg',
+  'ingredient-finder': '/4.jpeg',
+  'ai-photo-check': '/5.jpeg',
+  'country-budget-diet': '/6.jpeg',
+  'timers-workouts-water': '/7.jpeg',
+};
+
 export default function ServicesPage() {
   return (
     <div className="space-y-16 sm:space-y-20 pt-24 sm:pt-32 bg-sky-50/30 min-h-screen">
@@ -45,30 +54,43 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             {siteConfig.appFeatures.map((feature) => {
               const IconComponent = featureIconMap[feature.icon] || Languages;
+              const previewImg = featureImageMap[feature.id];
               return (
                 <Card
                   key={feature.id}
                   id={feature.id}
-                  className="p-6 sm:p-7 bg-white border border-sky-100 rounded-2xl shadow-xs hover:shadow-md hover:border-sky-300 transition-all flex flex-col justify-between space-y-5"
+                  className="bg-white border border-[#85CED1]/60 rounded-2xl overflow-hidden shadow-xs hover:shadow-md hover:border-[#85CED1] transition-all flex flex-col justify-between"
                 >
-                  <div className="space-y-4">
-                    <div className="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600">
-                      <IconComponent className="w-6 h-6" />
+                  {previewImg && (
+                    <div className="h-52 overflow-hidden bg-[#eef9f9] border-b border-[#85CED1]/40">
+                      <img
+                        src={previewImg}
+                        alt={feature.title}
+                        className="w-full h-full object-cover object-top"
+                        loading="lazy"
+                      />
                     </div>
-                    <h2 className="text-xl font-bold text-slate-900">{feature.title}</h2>
-                    <p className="text-sm text-slate-600 leading-relaxed">
-                      {feature.description}
-                    </p>
-                  </div>
+                  )}
+                  <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between space-y-5">
+                    <div className="space-y-4">
+                      <div className="w-12 h-12 rounded-2xl bg-[#85CED1]/25 border border-[#85CED1] flex items-center justify-center text-[#1c575a]">
+                        <IconComponent className="w-6 h-6" />
+                      </div>
+                      <h2 className="text-xl font-bold text-slate-900">{feature.title}</h2>
+                      <p className="text-sm text-slate-600 leading-relaxed">
+                        {feature.description}
+                      </p>
+                    </div>
 
-                  <ul className="space-y-2 pt-3 border-t border-sky-50">
-                    {feature.details.map((detail, idx) => (
-                      <li key={idx} className="flex items-start gap-2 text-xs text-slate-600">
-                        <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0 mt-0.5" />
-                        <span>{detail}</span>
-                      </li>
-                    ))}
-                  </ul>
+                    <ul className="space-y-2 pt-3 border-t border-sky-50">
+                      {feature.details.map((detail, idx) => (
+                        <li key={idx} className="flex items-start gap-2 text-xs text-slate-600">
+                          <CheckCircle2 className="w-4 h-4 text-[#246f73] shrink-0 mt-0.5" />
+                          <span>{detail}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </Card>
               );
             })}
@@ -78,9 +100,9 @@ export default function ServicesPage() {
 
       <section>
         <Container size="narrow">
-          <div className="p-6 sm:p-8 rounded-3xl bg-sky-50 border-2 border-sky-200 space-y-3">
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#85CED1]/20 border-2 border-[#85CED1] space-y-3">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-sky-500 text-white flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[#85CED1] text-slate-950 flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-5 h-5" />
               </div>
               <h3 className="text-lg font-extrabold text-slate-900">

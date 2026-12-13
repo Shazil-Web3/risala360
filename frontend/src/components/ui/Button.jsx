@@ -28,18 +28,18 @@ export default function Button({
 
   const variantStyles = {
     primary:
-      'bg-sky-500 hover:bg-sky-600 text-white shadow-sm hover:shadow-md hover:shadow-sky-500/20 border border-transparent',
+      'bg-[#85CED1] hover:bg-[#6ec1c5] text-slate-950 shadow-sm hover:shadow-md hover:shadow-[#85CED1]/30 border border-transparent',
     secondary:
-      'bg-sky-50 hover:bg-sky-100 text-sky-800 border border-sky-200/80',
+      'bg-[#85CED1]/20 hover:bg-[#85CED1]/35 text-slate-900 border border-[#85CED1]/60',
     amber:
       'bg-amber-500 hover:bg-amber-600 text-white shadow-sm hover:shadow-md border border-transparent',
     outline:
-      'bg-white hover:bg-sky-50 text-sky-900 border border-sky-200 hover:border-sky-300 shadow-xs',
+      'bg-white hover:bg-[#85CED1]/15 text-slate-900 border border-[#85CED1] hover:border-[#4fa6aa] shadow-xs',
     ghost:
-      'bg-transparent hover:bg-sky-50 text-slate-700 hover:text-sky-800 border border-transparent',
+      'bg-transparent hover:bg-[#85CED1]/15 text-slate-700 hover:text-slate-950 border border-transparent',
     white:
-      'bg-white hover:bg-sky-50 text-slate-900 shadow-sm border border-sky-200 hover:border-sky-300 hover:shadow-md',
-    dark: 'bg-sky-900 hover:bg-sky-950 text-white border border-sky-800 shadow-sm',
+      'bg-white hover:bg-[#eef9f9] text-slate-950 shadow-sm border border-[#85CED1]/60 hover:border-[#85CED1] hover:shadow-md',
+    dark: 'bg-[#164447] hover:bg-[#113436] text-white border border-[#246f73] shadow-sm',
   };
 
   const content = (

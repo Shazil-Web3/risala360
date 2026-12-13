@@ -111,7 +111,7 @@ export default function CookieBanner() {
                 variant="primary"
                 size="sm"
                 onClick={handleAcceptAll}
-                className="text-xs shadow-xs bg-sky-500 hover:bg-sky-600 text-white"
+                className="text-xs shadow-xs"
               >
                 Accept All
               </Button>
@@ -211,7 +211,7 @@ export default function CookieBanner() {
                 variant="primary"
                 size="sm"
                 onClick={handleSaveCustom}
-                className="text-xs bg-sky-500 hover:bg-sky-600 text-white"
+                className="text-xs"
               >
                 Save Preferences
               </Button>

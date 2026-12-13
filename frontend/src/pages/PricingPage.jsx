@@ -38,54 +38,66 @@ export default function PricingPage() {
       </section>
 
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          <Card className="p-8 bg-white border border-sky-200 rounded-3xl space-y-5">
-            <div className="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600">
-              <Smartphone className="w-6 h-6" />
-            </div>
-            <h2 className="text-2xl font-bold text-slate-900">Google Play Release</h2>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              Access {siteConfig.app.name} on Android through Google Play.
-            </p>
-            <ul className="space-y-2.5 text-sm text-slate-700">
-              <li className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>Multi-language recipe &amp; RTL display support</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>Dynamic serving &amp; macro calculator</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>Daily hydration, workout &amp; timer tools</span>
-              </li>
-            </ul>
-          </Card>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 max-w-5xl mx-auto items-center">
+          <div className="lg:col-span-7 grid grid-cols-1 gap-6">
+            <Card className="p-8 bg-white border border-[#85CED1]/60 rounded-3xl space-y-5">
+              <div className="w-12 h-12 rounded-2xl bg-[#85CED1]/25 border border-[#85CED1] flex items-center justify-center text-[#1c575a]">
+                <Smartphone className="w-6 h-6" />
+              </div>
+              <h2 className="text-2xl font-bold text-slate-900">Google Play Release</h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Access {siteConfig.app.name} on Android through Google Play.
+              </p>
+              <ul className="space-y-2.5 text-sm text-slate-700">
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>Multi-language recipe &amp; RTL display support</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>Dynamic serving &amp; macro calculator</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>Daily hydration, workout &amp; timer tools</span>
+                </li>
+              </ul>
+            </Card>
 
-          <Card className="p-8 bg-white border border-sky-200 rounded-3xl space-y-5">
-            <div className="w-12 h-12 rounded-2xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600">
-              <CreditCard className="w-6 h-6" />
+            <Card className="p-8 bg-white border border-[#85CED1]/60 rounded-3xl space-y-5">
+              <div className="w-12 h-12 rounded-2xl bg-[#85CED1]/25 border border-[#85CED1] flex items-center justify-center text-[#1c575a]">
+                <CreditCard className="w-6 h-6" />
+              </div>
+              <h2 className="text-2xl font-bold text-slate-900">Secure Play Billing</h2>
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Subscriptions and in-app purchases are processed exclusively through Google Play Billing and managed via RevenueCat.
+              </p>
+              <ul className="space-y-2.5 text-sm text-slate-700">
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>No credit card or banking data stored by {siteConfig.company.legalName}</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>Manage or cancel anytime in Google Play Store</span>
+                </li>
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#246f73] shrink-0" />
+                  <span>Transparent regional pricing displayed inside Google Play</span>
+                </li>
+              </ul>
+            </Card>
+          </div>
+
+          <div className="lg:col-span-5">
+            <div className="rounded-3xl overflow-hidden border border-[#85CED1]/70 shadow-md bg-white max-w-xs mx-auto">
+              <img
+                src="/7.jpeg"
+                alt="RISALA360: Fitness Hub Profile and Google Play Billing via RevenueCat"
+                className="w-full h-auto object-cover"
+              />
             </div>
-            <h2 className="text-2xl font-bold text-slate-900">Secure Play Billing</h2>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              Subscriptions and in-app purchases are processed exclusively through Google Play Billing and managed via RevenueCat.
-            </p>
-            <ul className="space-y-2.5 text-sm text-slate-700">
-              <li className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>No credit card or banking data stored by {siteConfig.company.legalName}</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>Manage or cancel anytime in Google Play Store</span>
-              </li>
-              <li className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-sky-500 shrink-0" />
-                <span>Transparent regional pricing displayed inside Google Play</span>
-              </li>
-            </ul>
-          </Card>
+          </div>
         </div>
       </Container>
 

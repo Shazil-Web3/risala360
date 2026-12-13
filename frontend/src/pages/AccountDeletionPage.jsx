@@ -89,7 +89,7 @@ export default function AccountDeletionPage() {
               <div className="pt-2">
                 <a
                   href={`mailto:${siteConfig.company.email.support}?subject=Delete%20My%20Account`}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-xs font-bold transition-colors"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#85CED1] hover:bg-[#6ec1c5] text-slate-950 text-xs font-bold transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5" />
                   Send Email to {siteConfig.company.email.support}

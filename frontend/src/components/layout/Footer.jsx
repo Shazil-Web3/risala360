@@ -6,7 +6,7 @@ import Container from '../ui/Container';
 
 export default function Footer() {
   return (
-    <footer className="bg-sky-950 text-sky-100 pt-16 pb-12 border-t border-sky-900">
+    <footer className="bg-[#113436] text-[#d8f1f2] pt-16 pb-12 border-t-4 border-[#85CED1]">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-sky-900/80">
           {/* Company Brand & Official Console Verification Details */}
@@ -21,7 +21,7 @@ export default function Footer() {
                 <span className="font-extrabold text-white text-lg tracking-tight">
                   {siteConfig.company.legalName}
                 </span>
-                <span className="text-[11px] font-bold text-sky-300 tracking-wider uppercase">
+                <span className="text-[11px] font-bold text-[#85CED1] tracking-wider uppercase">
                   {siteConfig.app.name}
                 </span>
               </div>
@@ -33,27 +33,27 @@ export default function Footer() {
 
             <div className="pt-2 space-y-2 text-xs text-sky-200/90">
               <div className="flex items-start gap-2.5">
-                <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                <MapPin className="w-4 h-4 text-[#85CED1] shrink-0 mt-0.5" />
                 <span>{siteConfig.company.address.full}</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Mail className="w-4 h-4 text-sky-400 shrink-0" />
+                <Mail className="w-4 h-4 text-[#85CED1] shrink-0" />
                 <a href={`mailto:${siteConfig.company.email.support}`} className="hover:text-white transition-colors">
                   Support Email: {siteConfig.company.email.support}
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-sky-400 shrink-0" />
+                <Phone className="w-4 h-4 text-[#85CED1] shrink-0" />
                 <a href={`tel:+${siteConfig.company.phoneRaw}`} className="hover:text-white transition-colors">
                   {siteConfig.company.phone}
                 </a>
               </div>
               <div className="flex items-center gap-2.5">
-                <FileText className="w-4 h-4 text-sky-400 shrink-0" />
+                <FileText className="w-4 h-4 text-[#85CED1] shrink-0" />
                 <span>License No: {siteConfig.company.licenseNumber}</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Hash className="w-4 h-4 text-sky-400 shrink-0" />
+                <Hash className="w-4 h-4 text-[#85CED1] shrink-0" />
                 <span>D-U-N-S Number: {siteConfig.company.dunsNumber}</span>
               </div>
             </div>
@@ -138,8 +138,8 @@ export default function Footer() {
             </ul>
 
             <div className="pt-3">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-900 text-[10px] font-semibold text-sky-200 border border-sky-700">
-                <ShieldCheck className="w-3.5 h-3.5 text-sky-300" />
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#85CED1]/15 text-[10px] font-semibold text-[#85CED1] border border-[#85CED1]/40">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#85CED1]" />
                 SHAMS License {siteConfig.company.licenseNumber}
               </span>
             </div>

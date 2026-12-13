@@ -74,13 +74,13 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <div className="hidden lg:flex items-center gap-1 bg-sky-50/90 p-1 rounded-xl border border-sky-100">
+          <div className="hidden lg:flex items-center gap-1 bg-[#85CED1]/15 p-1 rounded-xl border border-[#85CED1]/50">
             <Link
               to="/"
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+              className={`px-3.5 py-1.5 rounded-lg text-xs transition-all ${
                 location.pathname === '/'
-                  ? 'bg-white text-sky-700 shadow-xs font-bold'
-                  : 'text-slate-600 hover:text-sky-800 hover:bg-white/60'
+                  ? 'bg-[#85CED1] text-slate-950 shadow-xs font-bold'
+                  : 'text-slate-700 font-semibold hover:text-slate-950 hover:bg-white/70'
               }`}
             >
               Home
@@ -91,10 +91,10 @@ export default function Navbar() {
                 <Link
                   key={item.name}
                   to={item.href}
-                  className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+                  className={`px-3.5 py-1.5 rounded-lg text-xs transition-all ${
                     isActive
-                      ? 'bg-white text-sky-700 shadow-xs font-bold'
-                      : 'text-slate-600 hover:text-sky-800 hover:bg-white/60'
+                      ? 'bg-[#85CED1] text-slate-950 shadow-xs font-bold'
+                      : 'text-slate-700 font-semibold hover:text-slate-950 hover:bg-white/70'
                   }`}
                 >
                   {item.name}
@@ -115,7 +115,7 @@ export default function Navbar() {
 
             <Link
               to="/contact"
-              className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-sky-500 text-white hover:bg-sky-600 shadow-xs transition-all active:scale-95"
+              className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#85CED1] text-slate-950 hover:bg-[#6ec1c5] shadow-xs transition-all active:scale-95"
             >
               <span>App Support</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -168,7 +168,7 @@ export default function Navbar() {
               <Link
                 to="/contact"
                 onClick={closeMenu}
-                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-sky-500 text-white text-xs font-bold shadow-xs"
+                className="flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-[#85CED1] text-slate-950 text-xs font-bold shadow-xs"
               >
                 <span>Contact App Support</span>
                 <ArrowRight className="w-4 h-4" />
